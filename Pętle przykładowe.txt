@@ -1,0 +1,56 @@
+Zadanie 1. Wyświetlanie liczb od 1 do 10
+#include <iostream>
+using namespace std;
+int main() {
+    for (int liczba = 1; liczba <= 10; liczba++) {
+        cout << liczba << endl;
+    }
+    return 0;
+}
+Zadanie 2. Wyświetlanie liczb parzystych od 2 do 10
+#include <iostream>
+using namespace std;
+
+int main() {
+    for (int liczba = 2; liczba <= 10; liczba += 2) {
+        cout << liczba << endl;
+    }
+    return 0;
+}
+Zadanie 3. Wyświetlanie liczb od 100 do 50 (malejąco)
+#include <iostream>
+using namespace std;
+
+int main() {
+    for (int liczba = 100; liczba >= 50; liczba--) {
+        cout << liczba << endl;
+    }
+    return 0;}
+Zadanie 4. Wyświetlanie liczb od 1 do 20
+#include <iostream>
+using namespace std;
+
+int main() {
+    int liczba = 1;
+
+    while (liczba <= 20) {
+        cout << liczba << endl;
+        liczba++;
+    }
+
+    return 0;
+}
+Zadanie 5. Wyświetlanie liczb od 100 do 50 (malejąco)
+#include <iostream>
+using namespace std;
+
+int main() {
+    int liczba = 100;
+
+    while (liczba >= 50) {
+        cout << liczba << endl;
+        liczba--;
+    }
+    return 0;
+}
+
